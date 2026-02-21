@@ -5,3 +5,15 @@ Answer: To keep track of changes to code and promote collaboration.
 Q2: What field could data science be applied to? Give an Example.
 
 Answer: Sports Analytics
+
+
+Q3: What is the difference between Merging and Rebasing?
+
+Answer: Git merge combines branches by creating a new "merge commit," 
+preserving full history but potentially cluttering logs. 
+Git rebase moves a branch's commits to the tip of another, creating a 
+clean history by rewriting commits.
+
+Q4: What are you looking forward to this semester?
+
+Answer: CMSC320
